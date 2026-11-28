@@ -3,7 +3,9 @@
 Homebrew tap for apps by Takumi Kon.
 
 ```bash
-brew install --cask takumi8420/tap/divorn
+brew tap takumi8420/tap
+brew trust --cask takumi8420/tap/divorn   # recent Homebrew asks you to trust casks from third-party taps
+brew install --cask divorn
 ```
 
 | Cask | App |

@@ -4,10 +4,10 @@ cask "divorn" do
 
   url "https://github.com/takumi8420/Divorn/releases/download/v#{version}/Divorn-#{version}.dmg"
   name "Divorn"
-  desc "Name your macOS desktops (Spaces) and show the current one in the menu bar"
+  desc "Name your desktops (Spaces) and show the current one in the menu bar"
   homepage "https://github.com/takumi8420/Divorn"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Divorn.app"
 
