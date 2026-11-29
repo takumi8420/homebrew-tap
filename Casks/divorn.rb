@@ -1,6 +1,6 @@
 cask "divorn" do
-  version "0.1.4"
-  sha256 "774128fee1f3dba693b2d4d3161afddc9de8237d6ad10b29f266f356964bf727"
+  version "0.1.5"
+  sha256 "3383c7ad4df683cebba298c2c066d328845ceb0813fadf16da5a449e893f7e72"
 
   url "https://github.com/takumi8420/Divorn/releases/download/v#{version}/Divorn-#{version}.dmg"
   name "Divorn"
